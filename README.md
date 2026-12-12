@@ -1,3 +1,7 @@
+<!-- TEKNOFEST-REPOSITORY-NAME:START -->
+> **Canonical repository:** `teknofest-egitim-teknolojileri-bilgeders`
+<!-- TEKNOFEST-REPOSITORY-NAME:END -->
+
 <p align="center">
   <a href="https://www.teknofest.org/">
     <img src="https://img.shields.io/badge/TEKNOFEST_PROJECT-ARAT_DYNAMICS-0B3D91?style=for-the-badge" alt="TEKNOFEST Project by Arat Dynamics" />
@@ -116,8 +120,8 @@ graph LR
 
 ### Kurulum
 ```bash
-git clone https://github.com/bahattinyunus/teknofest_egitim_teknolojileri.git
-cd teknofest_egitim_teknolojileri
+git clone https://github.com/bahattinyunus/teknofest-egitim-teknolojileri-bilgeders.git
+cd teknofest-egitim-teknolojileri-bilgeders
 pip install -r requirements.txt # Varsa
 ```
 
