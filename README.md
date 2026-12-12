@@ -8,7 +8,7 @@
   </a>
 </p>
 
-﻿# <div align="center">🏛️ EDTECH-ARCHITECT: ELITE - ANSİKLOPEDİK REHBER 🏛️</div>
+﻿# <div align="center">🏛️ BİLGE DERS: ELITE - ANSİKLOPEDİK REHBER 🏛️</div>
 
 <div align="center">
   <img src="https://img.shields.io/badge/VERSION-2.0.0_STABLE-blue?style=for-the-badge&logo=gitbook" alt="Version">
@@ -19,8 +19,8 @@
 
 ---
 
-## 📖 Giriş ve Vizyon: EdTech 5.0
-**EdTech-Architect: Elite**, eğitimin dijital dönüşümünde "EdTech 5.0" evresini temsil eder. Bu evre, teknolojinin sadece bir araç değil, öğrencinin bilişsel süreçleriyle entegre bir "yardımcı beyin" olduğu süreci ifade eder. Sistem, öğrenmeyi pasif bir bilgi aktarımından, aktif bir "sinaptik inşaya" dönüştürür.
+## 📖 Giriş ve Vizyon: BİLGE DERS 5.0
+**EdTech-Architect: Elite**, eğitimin dijital dönüşümünde "BİLGE DERS 5.0" evresini temsil eder. Bu evre, teknolojinin sadece bir araç değil, öğrencinin bilişsel süreçleriyle entegre bir "yardımcı beyin" olduğu süreci ifade eder. Sistem, öğrenmeyi pasif bir bilgi aktarımından, aktif bir "sinaptik inşaya" dönüştürür.
 
 ### Temel Hedefler
 - **Bireysel Adaptasyon:** Müfredatın %100 oranında öğrenci potansiyeline göre şekillenmesi.
